@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-NI">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo de Car Wash Jubileo para solicitar y planificar autolavados a domicilio en Managua.">
+  <title>Car Wash Jubileo | Autolavado a domicilio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Navegación principal">
+      <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo.png" alt="Car Wash Jubileo, inicio" width="239" height="172"></a>
+      <div class="nav-links"><a href="#servicios">Servicios</a><a href="#combos">Combos</a><a href="#ubicacion">Cobertura</a><a href="#reservas">Reservas</a></div>
+      <a class="button wa-cta" href="https://wa.me/50582331366" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt=""><span>Cotizá por WhatsApp</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+        <p class="eyebrow">Car Wash Jubileo · Managua</p>
+        <h1>Autolavado premium a domicilio<span>.</span></h1>
+        <p>Elegí el servicio y decinos dónde está tu vehículo. Planificamos la visita a tu casa o negocio.</p>
+          <div class="actions"><a class="button wa-cta" href="https://wa.me/50582331366" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt="" width="20" height="20">Cotizá por WhatsApp</a><a class="outline" href="#reservas">Solicitar visita</a></div>
+        </div>
+      </div>
+    </section>
+    <section id="servicios" class="wrap section">
+      <h2>Cuidado para tu vehículo</h2>
+      <div class="grid service-grid">
+        <article class="card"><div class="copy"><h3>Lavado exterior</h3><p>Lavado de carrocería con shampoo.</p></div></article>
+        <article class="card"><div class="copy"><h3>Limpieza interior</h3><p>Aspirado y limpieza profunda con espuma y vapor.</p></div></article>
+        <article class="card"><div class="copy"><h3>Pulido y protección</h3><p>Pulido, pasteado y encerado protector.</p></div></article>
+      </div>
+    </section>
+    <section id="combos" class="section alternate">
+      <div class="wrap">
+        <h2>Combos a domicilio</h2>
+        <p class="muted">Precios anunciados por Jubileo, sujetos a confirmación.</p>
+        <div id="catalogo" class="grid service-grid"></div>
+        <h3 class="promo-title">Promociones de Jubileo</h3>
+        <div class="grid promo-gallery">
+          <a href="./assets/jubileo-combos.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-combos.jpg" alt="" loading="lazy"><span>Ver afiche de combos</span></a>
+          <a href="./assets/jubileo-premium.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-premium.jpg" alt="" loading="lazy"><span>Ver afiche de servicio premium</span></a>
+          <a href="./assets/jubileo-domicilio.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-domicilio.jpg" alt="" loading="lazy"><span>Ver afiche de autolavado a domicilio</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="reservas" class="section">
+      <div class="wrap reservation">
+        <div>
+          <p class="eyebrow">Solicitud de visita</p>
+          <h2>¿Dónde está tu vehículo?</h2>
+          <p>Indicá el sector, una referencia de llegada y cuándo preferís la visita. El horario queda pendiente de confirmación en la agenda.</p>
+          <p class="muted">Demo local. Usá datos de ejemplo. La solicitud queda en este navegador.</p>
+          <button type="button" class="outline" id="ejemplo-reserva" disabled>Usar datos de ejemplo</button>
+        </div>
+        <form id="reserva">
+          <div class="form-grid">
+            <label>Nombre<input name="name" maxlength="80" required></label>
+            <label>WhatsApp<input name="phone" type="tel" maxlength="22" pattern="[+0-9 \(\)\-]{8,22}" required></label>
+          </div>
+          <label>Combo<select name="service" required></select></label>
+          <label>Sector o barrio<input name="sector" maxlength="80" placeholder="Ej. Veracruz" required></label>
+          <label>Dirección y referencia<textarea name="address" maxlength="240" rows="2" placeholder="Ej. Entrada principal, casa de portón azul" required></textarea></label>
+          <label>Pin de ubicación (opcional)<input name="pin" type="url" maxlength="300" placeholder="Enlace de Google Maps o similar"></label>
+          <div class="form-grid">
+            <label>Fecha preferida<input name="date" type="date" required></label>
+            <label>Franja preferida<select name="slot" required></select></label>
+          </div>
+          <button type="submit" disabled>Registrar solicitud</button>
+          <p id="reserva-estado" role="status">Si el formulario no carga, abrí la demo desde su servidor local (http://127.0.0.1), en vez de abrir index.html directamente.</p>
+        </form>
+      </div>
+    </section>
+    <section id="ubicacion" class="wrap section location">
+      <iframe class="location-map" title="Google Maps de la referencia en Veracruz" loading="lazy" src="https://maps.google.com/maps?q=12.15225%2C-86.41205&amp;z=15&amp;output=embed" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div>
+        <p class="eyebrow">Cobertura a domicilio</p>
+        <h2>Casa o negocio en Managua</h2>
+        <p>Referencia publicada en Veracruz, una cuadra al sur de la terminal de buses. El punto del mapa es orientativo. Indicá tu dirección para coordinar la visita.</p>
+        <a class="outline" href="https://www.google.com/maps/search/?api=1&amp;query=12.15225%2C-86.41205" target="_blank" rel="noopener">Ver referencia en el mapa</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo.png" alt="Car Wash Jubileo, inicio" width="239" height="172"></a>
+        <p>Autolavado y detallado a domicilio en Managua.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegación del pie">
+        <h2>Explorá</h2>
+        <a href="#servicios">Servicios</a>
+        <a href="#combos">Combos</a>
+        <a href="#ubicacion">Cobertura</a>
+        <a href="#reservas">Solicitar visita</a>
+      </nav>
+      <div class="footer-contact">
+        <h2>Contacto</h2>
+        <p>Atención a domicilio en Managua, Nicaragua.</p>
+        <a class="button wa-cta" href="https://wa.me/50582331366" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt="">+505 8233 1366</a>
+      </div>
+    </div>
+    <div class="wrap footer-links">
+      <p>Car Wash Jubileo</p>
+      <a class="outline" href="./demo.html">Administrador</a>
+    </div>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

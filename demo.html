@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-NI">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda de visitas | Car Wash Jubileo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="./index.html"><img class="brand-mark" src="./assets/logo.png" alt="Car Wash Jubileo, inicio" width="239" height="172"></a><a href="./index.html">Volver a la landing</a></nav></header>
+  <main class="wrap section">
+    <p class="eyebrow">Car Wash Jubileo · Demo</p>
+    <h1 class="agenda-title">Agenda de visitas</h1>
+    <section id="acceso">
+      <form id="login">
+        <h2>Ingresar como administrador</h2>
+        <label>Usuario<input name="user" autocomplete="username" required></label>
+        <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+        <div class="actions"><button type="button" id="ejemplo" class="outline">Usar datos de demo</button><button type="submit">Ingresar</button></div>
+      </form>
+    </section>
+    <section id="agenda" hidden>
+      <div class="agenda-toolbar">
+        <h2>Planificá por día, franja y sector</h2>
+        <div class="actions"><button id="actualizar" class="outline">Actualizar agenda</button><button id="salir" class="outline">Cerrar sesión</button></div>
+      </div>
+      <div class="form-grid agenda-filters">
+        <label>Filtrar por fecha<input type="date" id="filtro-fecha"></label>
+        <label>Filtrar por franja<select id="filtro-franja"></select></label>
+        <label>Filtrar por sector<input type="search" id="filtro-sector" placeholder="Todos los sectores"></label>
+      </div>
+      <div class="appointments" id="citas"></div>
+    </section>
+    <p id="aviso" role="status"></p>
+  </main>
+  <dialog id="mensaje"><form method="dialog"><div class="dialog-head"><h2>Vista previa de WhatsApp</h2><button class="outline" aria-label="Cerrar">×</button></div><p class="muted">Vista previa de la demo. El mensaje se muestra en pantalla.</p><pre id="texto-mensaje"></pre></form></dialog>
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>
