@@ -54,6 +54,14 @@ function scheduleForm(row) {
   return form;
 }
 
+function whatsappRecipient(phone) {
+  const digits = phone.replace(/\D/g, '');
+  if (digits === '00000000' || digits === '50500000000') return '';
+  if (phone.trim().startsWith('+')) return /^[1-9]\d{7,14}$/.test(digits) ? digits : '';
+  if (/^505\d{8}$/.test(digits)) return digits;
+  return /^\d{8}$/.test(digits) ? '505' + digits : '';
+}
+
 function render(row) {
   const name = combos.find(combo => combo.id === row.service)?.name ?? 'Servicio';
   const card = node('article', '', 'appointment demo-appointment');
@@ -78,8 +86,18 @@ function render(row) {
   if (row.status === 'Confirmada') {
     const reply = node('button', 'Previsualizar WhatsApp', 'outline');
     reply.onclick = () => {
-      find('texto-mensaje').textContent = 'Hola, ' + row.name + '. Car Wash Jubileo confirma tu visita para ' +
+      const message = 'Hola, ' + row.name + '. Car Wash Jubileo confirma tu visita para ' +
         name + ' el ' + time + '. Sector: ' + row.sector + '. Dirección: ' + row.address + (pin ? '. Pin: ' + pin : '.');
+      find('texto-mensaje').textContent = message;
+      const recipient = whatsappRecipient(row.phone);
+      const link = find('abrir-whatsapp');
+      link.hidden = !recipient;
+      find('whatsapp-sin-numero').hidden = Boolean(recipient);
+      if (recipient) {
+        link.href = 'https://wa.me/' + recipient + '?text=' + encodeURIComponent(message);
+      } else {
+        link.removeAttribute('href');
+      }
       find('mensaje').showModal();
     };
     actions.append(reply);
