@@ -7,43 +7,80 @@
   <title>Car Wash Jubileo | Autolavado a domicilio</title>
   <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body class="jubileo">
   <header class="site-header">
     <nav class="wrap site-nav" aria-label="Navegación principal">
-      <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo.png" alt="Car Wash Jubileo, inicio" width="239" height="172"></a>
+      <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo-transparente.png" alt="Car Wash Jubileo, inicio" width="400" height="290"></a>
       <div class="nav-links"><a href="#servicios">Servicios</a><a href="#combos">Combos</a><a href="#ubicacion">Cobertura</a><a href="#reservas">Reservas</a></div>
       <a class="button wa-cta" href="https://wa.me/50582331366" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt=""><span>Cotizá por WhatsApp</span></a>
     </nav>
   </header>
   <main>
     <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img class="is-current" src="./assets/jubileo-espuma.jpg" alt="" fetchpriority="high">
+        <img src="./assets/jubileo-portada.jpg" alt="" fetchpriority="low">
+        <img src="./assets/jubileo-acabado.jpg" alt="" fetchpriority="low">
+      </div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-        <p class="eyebrow">Car Wash Jubileo · Managua</p>
-        <h1>Autolavado premium a domicilio<span>.</span></h1>
-        <p>Elegí el servicio y decinos dónde está tu vehículo. Planificamos la visita a tu casa o negocio.</p>
-          <div class="actions"><a class="button wa-cta" href="https://wa.me/50582331366" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt="" width="20" height="20">Cotizá por WhatsApp</a><a class="outline" href="#reservas">Solicitar visita</a></div>
+          <p class="eyebrow">Car Wash Jubileo · Managua</p>
+          <h1>Autolavado<br>premium<br>a domicilio<span>.</span></h1>
+          <p>Elegí el servicio y decinos dónde está tu vehículo. Planificamos la visita a tu casa o negocio.</p>
+          <div class="actions"><a class="button wa-cta" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20Quisiera%20cotizar%20un%20autolavado%20a%20domicilio." target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt="" width="20" height="20">Cotizá por WhatsApp</a><a class="hero-secondary" href="#reservas">Solicitar visita</a></div>
+        </div>
+        <img class="hero-portrait" src="./assets/jubileo-tecnico.png" alt="Técnico de autolavado con uniforme de Car Wash Jubileo" width="720" height="1080" fetchpriority="high">
+      </div>
+      <button type="button" class="hero-motion outline" aria-pressed="false" hidden>Pausar fondos</button>
+    </section>
+    <section id="servicios" class="section">
+      <div class="wrap">
+        <div class="section-intro"><h2>Cuidado para tu vehículo</h2><p class="muted">Elegí qué querés limpiar o proteger y cotizá la visita.</p></div>
+        <div class="grid sales-grid">
+          <article class="card">
+            <img src="./assets/servicio-lavado.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Lavado exterior</h3><p>Lavado de carrocería con shampoo.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20Quisiera%20cotizar%20lavado%20exterior%20a%20domicilio." target="_blank" rel="noopener" aria-label="Cotizar Lavado exterior">Cotizar servicio</a></div></div>
+          </article>
+          <article class="card">
+            <img src="./assets/servicio-interior.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Limpieza interior</h3><p>Aspirado y limpieza profunda con espuma y vapor.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20Quisiera%20cotizar%20limpieza%20interior%20a%20domicilio." target="_blank" rel="noopener" aria-label="Cotizar Limpieza interior">Cotizar servicio</a></div></div>
+          </article>
+          <article class="card">
+            <img src="./assets/servicio-pulido.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Pulido y protección</h3><p>Pulido, pasteado y encerado protector.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20Quisiera%20cotizar%20pulido%20y%20protecci%C3%B3n%20a%20domicilio." target="_blank" rel="noopener" aria-label="Cotizar Pulido y protección">Cotizar servicio</a></div></div>
+          </article>
         </div>
       </div>
     </section>
-    <section id="servicios" class="wrap section">
-      <h2>Cuidado para tu vehículo</h2>
-      <div class="grid service-grid">
-        <article class="card"><div class="copy"><h3>Lavado exterior</h3><p>Lavado de carrocería con shampoo.</p></div></article>
-        <article class="card"><div class="copy"><h3>Limpieza interior</h3><p>Aspirado y limpieza profunda con espuma y vapor.</p></div></article>
-        <article class="card"><div class="copy"><h3>Pulido y protección</h3><p>Pulido, pasteado y encerado protector.</p></div></article>
-      </div>
-    </section>
+
     <section id="combos" class="section alternate">
       <div class="wrap">
-        <h2>Combos a domicilio</h2>
-        <p class="muted">Precios anunciados por Jubileo, sujetos a confirmación.</p>
-        <div id="catalogo" class="grid service-grid"></div>
+        <div class="section-intro"><h2>Combos a domicilio</h2><p class="muted">Compará los precios anunciados por Jubileo y elegí según tu vehículo. Precios sujetos a confirmación.</p></div>
+        <div id="catalogo" class="grid service-grid sales-grid"></div>
         <h3 class="promo-title">Promociones de Jubileo</h3>
         <div class="grid promo-gallery">
           <a href="./assets/jubileo-combos.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-combos.jpg" alt="" loading="lazy"><span>Ver afiche de combos</span></a>
           <a href="./assets/jubileo-premium.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-premium.jpg" alt="" loading="lazy"><span>Ver afiche de servicio premium</span></a>
           <a href="./assets/jubileo-domicilio.jpg" target="_blank" rel="noopener"><img src="./assets/jubileo-domicilio.jpg" alt="" loading="lazy"><span>Ver afiche de autolavado a domicilio</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="productos" class="section products-section">
+      <div class="wrap">
+        <div class="section-intro"><h2>Productos para el cuidado</h2><p class="muted">Diseños ilustrativos para la demo. Consultá cuáles pueden usarse en tu visita.</p></div>
+        <div class="grid sales-grid">
+          <article class="card product-card">
+            <img src="./assets/producto-shampoo.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Shampoo automotriz</h3><p>Para lavar la carrocería y retirar la suciedad de uso diario.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20%C2%BFEste%20producto%20se%20puede%20incluir%20en%20una%20visita%20a%20domicilio%3F%20Shampoo%20automotriz." target="_blank" rel="noopener" aria-label="Consultar por Shampoo automotriz">Consultar por WhatsApp</a></div></div>
+          </article>
+          <article class="card product-card">
+            <img src="./assets/producto-espuma.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Espuma para tapicería</h3><p>Para limpiar superficies de tela en el interior del vehículo.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20%C2%BFEste%20producto%20se%20puede%20incluir%20en%20una%20visita%20a%20domicilio%3F%20Espuma%20para%20tapicer%C3%ADa." target="_blank" rel="noopener" aria-label="Consultar por Espuma para tapicería">Consultar por WhatsApp</a></div></div>
+          </article>
+          <article class="card product-card">
+            <img src="./assets/producto-cera.jpg" alt="" width="576" height="576" loading="lazy">
+            <div class="copy"><h3>Cera protectora</h3><p>Para realzar el brillo y proteger el acabado de la carrocería.</p><div class="actions single"><a class="outline" href="https://wa.me/50582331366?text=Hola%2C%20Car%20Wash%20Jubileo.%20%C2%BFEste%20producto%20se%20puede%20incluir%20en%20una%20visita%20a%20domicilio%3F%20Cera%20protectora." target="_blank" rel="noopener" aria-label="Consultar por Cera protectora">Consultar por WhatsApp</a></div></div>
+          </article>
         </div>
       </div>
     </section>
@@ -74,7 +111,8 @@
         </form>
       </div>
     </section>
-    <section id="ubicacion" class="wrap section location">
+    <section id="ubicacion" class="section">
+      <div class="wrap location">
       <iframe class="location-map" title="Google Maps de la referencia en Veracruz" loading="lazy" src="https://maps.google.com/maps?q=12.15225%2C-86.41205&amp;z=15&amp;output=embed" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       <div>
         <p class="eyebrow">Cobertura a domicilio</p>
@@ -82,17 +120,19 @@
         <p>Referencia publicada en Veracruz, una cuadra al sur de la terminal de buses. El punto del mapa es orientativo. Indicá tu dirección para coordinar la visita.</p>
         <a class="outline" href="https://www.google.com/maps/search/?api=1&amp;query=12.15225%2C-86.41205" target="_blank" rel="noopener">Ver referencia en el mapa</a>
       </div>
+      </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo.png" alt="Car Wash Jubileo, inicio" width="239" height="172"></a>
+        <a class="site-brand" href="./index.html"><img class="brand-mark" src="./assets/logo-transparente.png" alt="Car Wash Jubileo, inicio" width="400" height="290"></a>
         <p>Autolavado y detallado a domicilio en Managua.</p>
       </div>
       <nav class="footer-nav" aria-label="Navegación del pie">
         <h2>Explorá</h2>
         <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
         <a href="#combos">Combos</a>
         <a href="#ubicacion">Cobertura</a>
         <a href="#reservas">Solicitar visita</a>
